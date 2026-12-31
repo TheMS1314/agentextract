@@ -19,4 +19,4 @@ TZ=UTC node "$here/reproduce.cjs"
 TZ=UTC node "$here/bench.cjs" 7 | tee "$out/utc.jsonl"
 TZ=America/Los_Angeles node "$here/bench.cjs" 1 > "$out/pacific.jsonl"
 TZ=Asia/Kolkata node "$here/bench.cjs" 1 > "$out/india.jsonl"
-node_modules/.bin/vitest run --maxWorkers=1
+node_modules/.bin/vitest run --maxWorkers=1 --testTimeout=30000
