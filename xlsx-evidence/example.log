@@ -1,0 +1,10 @@
+dist-base extracted truncated = false
+=== Invoices ===
+INV-0	Tue Jul 18 1905 00:00:00 GMT+0000 (Coordinated Universal Time)	Thu Jan 11 1900 00:00:00 GMT+0000 (Coordinated Universal Time)	Tue Jul 18 1905 00:00:00 GMT+0000 (Coordinated Universal Time)
+INV-1	Tue Jul 18 1905 00:00:00 GMT+0000 (Coordinated Universal Time)	Thu Jan 11 1900 00:00:00 GMT+0000 (Coordinated Universal Time)	Tue Jul 18 1905 00:00:00 GMT+0000 (Coordinated Universal Time)
+INV-2	Tue Jul 18 1905 00:00:00 GMT+0000 (Coordinated Universal Time)	Thu Jan 11 1900 00:00:00 GMT+0000 (Coordinated Universal Time)	Tue Jul 18 1905 00:00:00 GMT+0000 (Coordinated Universal Time)
+dist extracted truncated = false
+=== Invoices ===
+INV-0	2026-01-01	12:00:00.123	2026-01-01T12:00:00.123
+INV-1	2026-01-02	12:01:01.123	2026-01-02T12:01:01.123
+INV-2	2026-01-03	12:02:02.123	2026-01-03T12:02:02.123
